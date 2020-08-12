@@ -1,5 +1,3 @@
-# Editing settings
-
 To edit your settings, click on the gear in the bottom left of the tool's window. These include the following:
 
 
