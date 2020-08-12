@@ -19,6 +19,7 @@ This setting is **incredibly important.** It will make or break the functionalit
 
 
 If this setting is misconfigured, the tool will not copy the item you have rolled correctly. It may get the item before the servers respond with the new one, or it may be too late if you are clicking too fast. **I recommend testing this in standard before trusting it in league.**
+
 4. Sound to play on filter hit
 This simply changes the sound that is played when the filter is hit. There are two presets, you can change this as you please with a .WAV file.
 5. Volume of clip
