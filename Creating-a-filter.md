@@ -1,5 +1,7 @@
 # Creating a New Filter
-To create a new filter, click the **New** button in the top left. Alternatively, press Ctrl+N. Type a name for your new filter, and click **ok**.\n
+To create a new filter, click the **New** button in the top left. Alternatively, press Ctrl+N. Type a name for your new filter, and click **ok**.
+
+
 Now, click the **+** sign next to your new filter's name in the top left. This will create a new **subfilter** within your filter. To begin editing the subfilter, click the subfilter's name on the left.
 
 You will now have something like this:
