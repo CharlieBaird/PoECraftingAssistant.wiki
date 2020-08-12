@@ -11,5 +11,7 @@ Unlike the [official trade site](https://www.pathofexile.com/trade/search/Standa
 ## Pseudo mods
 The tool also supports a few pseudo modifiers. These, as of August 12, 2020, include #% total resistance, #% elemental resistance, #% quality, #% item quantity (for maps), etc. For pseudo modifiers like "#% total resistance," you can specify a minimum/maximum value.
 
+
+## Example filters
 Example filter for map rolling:
 
