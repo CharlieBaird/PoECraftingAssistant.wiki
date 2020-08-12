@@ -14,4 +14,4 @@ The tool also supports a few pseudo modifiers. These, as of August 12, 2020, inc
 
 ## Example filters
 Example filter for map rolling:
-
+![Image](https://i.imgur.com/hBHRldZ.jpg)
