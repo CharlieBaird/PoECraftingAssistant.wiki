@@ -8,4 +8,8 @@ Once you are in the PoE client window, you will know the filter is still active 
 
 The actions that take place when the filter is hit are configurable. Head over to [Settings](https://github.com/CharlieBaird/PoECraftingAssistant/wiki/Settings) to change these actions.
 
+
 Hotkeys are also configurable. Head to [Hotkeys](https://github.com/CharlieBaird/PoECraftingAssistant/wiki/Hotkeys) to configure your hotkeys.
+
+
+For help creating advanced filters, go to [Advanced filters](https://github.com/CharlieBaird/PoECraftingAssistant/wiki/Advanced-filters) to configure your hotkeys.
