@@ -24,4 +24,4 @@ If this setting is misconfigured, the tool will not copy the item you have rolle
 5. Volume of clip: Self-explanatory.
 
 
-6. Disable tool on window focus: If the filter is active, this will disable the filter when the window regains focus. This can be done by pressing Ctrl+F or simply alt-tabbing into the window.
+6. Pastebin developer key: This is required if you want to export a filter onto Pastebin. To get your key, create a Pastebin account and retrieve the key from https://pastebin.com/doc_api
